@@ -1,0 +1,19 @@
+# macOS & Finder
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager & Xcode
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+
+# Temporary build & packaging artifacts (keep dist/CopyDeck.dmg for GitHub distribution)
+build/
+dist/*
+!dist/CopyDeck.dmg
+Resources/AppIcon.iconset/
